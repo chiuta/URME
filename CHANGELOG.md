@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 2.4.4 — 2026-11-29
+
+- Nou: buton „Exportă GeoJSON” lângă GPX în Ghidul pe teren (puncte marcate + traseul înregistrat local, coordonate [lon, lat]); text în 8 limbi (cele neromâne asistate de AI); fără rețea. Test: tests/geojson-v245.test.mjs. Hash-urile CSP recalculate cu fff-kit build.mjs.
+
 ## 2.4.3 — 2026-11-20
 
 - Metadate: numele aplicației din `app.json` și din `fff-info` era un fragment de cod (un `<title>` dintr-un șablon al scriptului, luat în locul titlului paginii); acum este titlul real (constatat la scanarea tuturor fișierelor app.json din depozite, 19 noiembrie 2026; kit fff 1.8.1 corectează citirea titlului)
