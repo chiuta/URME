@@ -137,7 +137,7 @@ Descarcă `index.html` și deschide-l în browser; funcționează fără interne
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 
@@ -145,6 +145,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-URME este un ghid de drumeție offline într-un singur fișier, în limba română, pentru un traseu circular de ~11 km lângă Aluniș și Colți (Munții Buzăului, România): pădure, plante medicinale, chihlimbar, fosile și biserica rupestră de la Aluniș. Este informativ și neoficial, are o notă de siguranță vizibilă, folosește o hartă schematică SVG (nu pentru navigație), fără GPS, și nu face cereri de rețea; din 1.1.0 stochează în localStorage doar bifările listei de echipament și două preferințe ale hărții cerului. Include un planificator local de lumină (răsărit/apus pentru zona Colți) și un buton de copiere a echipamentului lipsă. Licență MIT.
+URME este un ghid de drumeție offline într-un singur fișier, în limba română, pentru un traseu circular de ~11 km lângă Aluniș și Colți (Munții Buzăului, România): pădure, plante medicinale, chihlimbar, fosile și biserica rupestră de la Aluniș. Este informativ și neoficial, are o notă de siguranță vizibilă, folosește o hartă schematică SVG (nu pentru navigație), fără GPS, și nu face cereri de rețea; din 1.1.0 stochează în localStorage doar bifările listei de echipament și două preferințe ale hărții cerului. Include un planificator local de lumină (răsărit/apus pentru zona Colți) și un buton de copiere a echipamentului lipsă. Licență Apache-2.0.
 
 Noutăți în 1.1.0: o hartă offline a cerului pentru zona Colți–Aluniș (stele până la magnitudinea 5, figuri de constelații, Soare, Lună cu fază, planetele Mercur–Saturn; efemeride locale), o listă persistentă de echipament, o fișă de teren tipăribilă pe o pagină, cu cod QR către ghidul publicat, și dialogul „Transparență”. Interfață doar în română; nu este un instrument de navigație.

@@ -138,7 +138,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE`.
+Apache-2.0 — ver o ficheiro `LICENSE`.
 
 ## Autor
 
@@ -146,6 +146,6 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumo
 
-O URME é um guia de caminhada offline em romeno, num único ficheiro, para um percurso circular de cerca de 11 km perto de Aluniș e Colți (Montes Buzău, Roménia): floresta, plantas medicinais, âmbar, fósseis e a igreja escavada na rocha de Aluniș. É informativo e não oficial, tem um aviso de segurança destacado, usa um mapa SVG esquemático (não serve para navegação), não usa GPS e não faz pedidos de rede; desde a 1.1.0 guarda apenas as marcas da lista de equipamento e duas preferências do mapa celeste em localStorage. Inclui um planeador local de luz do dia (nascer/pôr do sol para a zona de Colți) e um botão para copiar o equipamento em falta. Licenciado sob MIT.
+O URME é um guia de caminhada offline em romeno, num único ficheiro, para um percurso circular de cerca de 11 km perto de Aluniș e Colți (Montes Buzău, Roménia): floresta, plantas medicinais, âmbar, fósseis e a igreja escavada na rocha de Aluniș. É informativo e não oficial, tem um aviso de segurança destacado, usa um mapa SVG esquemático (não serve para navegação), não usa GPS e não faz pedidos de rede; desde a 1.1.0 guarda apenas as marcas da lista de equipamento e duas preferências do mapa celeste em localStorage. Inclui um planeador local de luz do dia (nascer/pôr do sol para a zona de Colți) e um botão para copiar o equipamento em falta. Licenciado sob Apache-2.0.
 
 Novidades na 1.1.0: uma carta celeste offline para a zona Colți–Aluniș (estrelas até à magnitude 5, figuras de constelações, Sol, Lua com fase, planetas de Mercúrio a Saturno; efemérides locais), uma lista de equipamento persistente, uma ficha de campo imprimível de uma página com código QR para o guia publicado e a caixa de diálogo «Transparência». Interface apenas em romeno; não é uma ferramenta de navegação.

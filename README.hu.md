@@ -138,7 +138,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt.
+Apache-2.0 — lásd a `LICENSE` fájlt.
 
 ## Szerző
 

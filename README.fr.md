@@ -138,7 +138,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`.
+Apache-2.0 — voir le fichier `LICENSE`.
 
 ## Auteur
 
@@ -146,7 +146,7 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf
 
 ## Résumé
 
-URME est un guide de randonnée hors ligne en roumain, en un seul fichier, pour un circuit d'environ 11 km près d'Aluniș et de Colți (monts Buzău, Roumanie) : forêt, plantes médicinales, ambre, fossiles et l'église rupestre d'Aluniș. Il est informatif et non officiel, comporte un avertissement de sécurité bien visible, utilise une carte SVG schématique (pas pour la navigation), pas de GPS, et n'effectue aucune requête réseau ; depuis la 1.1.0, il ne stocke dans localStorage que les cases cochées de la liste d'équipement et deux préférences de la carte du ciel. Il comprend un planificateur local de lumière du jour (lever/coucher du Soleil pour la région de Colți) et un bouton de copie du matériel manquant. Sous licence MIT.
+URME est un guide de randonnée hors ligne en roumain, en un seul fichier, pour un circuit d'environ 11 km près d'Aluniș et de Colți (monts Buzău, Roumanie) : forêt, plantes médicinales, ambre, fossiles et l'église rupestre d'Aluniș. Il est informatif et non officiel, comporte un avertissement de sécurité bien visible, utilise une carte SVG schématique (pas pour la navigation), pas de GPS, et n'effectue aucune requête réseau ; depuis la 1.1.0, il ne stocke dans localStorage que les cases cochées de la liste d'équipement et deux préférences de la carte du ciel. Il comprend un planificateur local de lumière du jour (lever/coucher du Soleil pour la région de Colți) et un bouton de copie du matériel manquant. Sous licence Apache-2.0.
 
 Nouveau dans la 1.1.0 : une carte du ciel hors ligne pour la région Colți–Aluniș (étoiles jusqu'à la magnitude 5, figures des constellations, Soleil, Lune avec phase, planètes de Mercure à Saturne ; éphémérides locales), une liste d'équipement persistante, une fiche de terrain imprimable d'une page avec un code QR vers le guide publié, et la boîte de dialogue « Transparence ». Interface uniquement en roumain ; ce n'est pas un outil de navigation.
 

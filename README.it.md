@@ -136,7 +136,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`.
+Apache-2.0 — vedi il file `LICENSE`.
 
 ## Autore
 

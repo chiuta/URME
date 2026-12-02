@@ -138,7 +138,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`.
+Apache-2.0 — siehe die Datei `LICENSE`.
 
 ## Autor
 
@@ -146,6 +146,6 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
 
-URME ist ein rumänischsprachiger Offline-Wanderführer in einer einzigen Datei für eine etwa 11 km lange Rundwanderung bei Aluniș und Colți (Buzău-Gebirge, Rumänien): Wald, Heilpflanzen, Bernstein, Fossilien und die Felsenkirche von Aluniș. Er ist informativ und inoffiziell, enthält einen deutlichen Sicherheitshinweis, nutzt eine schematische SVG-Karte (nicht zur Navigation), kein GPS und stellt keine Netzwerkanfragen; seit 1.1.0 speichert er nur die Häkchen der Ausrüstungs-Checkliste und zwei Einstellungen der Sternkarte in localStorage. Er enthält einen lokalen Tageslichtplaner (Sonnenaufgang/-untergang für die Gegend um Colți) und eine Schaltfläche zum Kopieren der fehlenden Ausrüstung. MIT-lizenziert.
+URME ist ein rumänischsprachiger Offline-Wanderführer in einer einzigen Datei für eine etwa 11 km lange Rundwanderung bei Aluniș und Colți (Buzău-Gebirge, Rumänien): Wald, Heilpflanzen, Bernstein, Fossilien und die Felsenkirche von Aluniș. Er ist informativ und inoffiziell, enthält einen deutlichen Sicherheitshinweis, nutzt eine schematische SVG-Karte (nicht zur Navigation), kein GPS und stellt keine Netzwerkanfragen; seit 1.1.0 speichert er nur die Häkchen der Ausrüstungs-Checkliste und zwei Einstellungen der Sternkarte in localStorage. Er enthält einen lokalen Tageslichtplaner (Sonnenaufgang/-untergang für die Gegend um Colți) und eine Schaltfläche zum Kopieren der fehlenden Ausrüstung. Apache-2.0-lizenziert.
 
 Neu in 1.1.0: eine Offline-Sternkarte für die Gegend Colți–Aluniș (Sterne bis Größenklasse 5, Sternbildfiguren, Sonne, Mond mit Phase, Planeten Merkur–Saturn; lokale Ephemeriden), eine dauerhafte Ausrüstungs-Checkliste, ein einseitiges druckbares Feldblatt mit QR-Code zum veröffentlichten Führer und der Dialog „Transparenz“. Oberfläche nur auf Rumänisch; kein Navigationswerkzeug.

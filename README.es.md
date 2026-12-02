@@ -138,7 +138,7 @@ In the field guide: the checkbox **"Also record the route walked (memory only)"*
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`.
+Apache-2.0 — véase el archivo `LICENSE`.
 
 ## Autor
 
@@ -146,6 +146,6 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-URME es una guía de senderismo de un único archivo, sin conexión y en rumano, para una ruta circular de unos 11 km cerca de Aluniș y Colți (montes Buzău, Rumanía): bosque, plantas medicinales, ámbar, fósiles y la iglesia rupestre de Aluniș. Es informativa y no oficial, tiene un aviso de seguridad destacado, usa un mapa SVG esquemático (no apto para la navegación), no usa GPS y no realiza solicitudes de red; desde la 1.1.0 solo guarda en localStorage las marcas de la lista de equipo y dos preferencias del mapa del cielo. Incluye un planificador local de luz diurna (salida/puesta del sol para la zona de Colți) y un botón para copiar el equipo que falta. Licencia MIT.
+URME es una guía de senderismo de un único archivo, sin conexión y en rumano, para una ruta circular de unos 11 km cerca de Aluniș y Colți (montes Buzău, Rumanía): bosque, plantas medicinales, ámbar, fósiles y la iglesia rupestre de Aluniș. Es informativa y no oficial, tiene un aviso de seguridad destacado, usa un mapa SVG esquemático (no apto para la navegación), no usa GPS y no realiza solicitudes de red; desde la 1.1.0 solo guarda en localStorage las marcas de la lista de equipo y dos preferencias del mapa del cielo. Incluye un planificador local de luz diurna (salida/puesta del sol para la zona de Colți) y un botón para copiar el equipo que falta. Licencia Apache-2.0.
 
 Novedades en la 1.1.0: una carta celeste sin conexión para la zona Colți–Aluniș (estrellas hasta magnitud 5, figuras de constelaciones, Sol, Luna con fase, planetas de Mercurio a Saturno; efemérides locales), una lista de equipo persistente, una ficha de campo imprimible de una página con un código QR a la guía publicada y el cuadro de diálogo «Transparencia». Interfaz solo en rumano; no es una herramienta de navegación.
