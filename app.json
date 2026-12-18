@@ -22,7 +22,7 @@
     "urme.sky"
   ],
   "sizeBytes": 1393169,
-  "sha256": "063728e1574912cf332201a910f6b7de4c4bd0111b5b884b7c4bc820760351c5",
+  "sha256": "f5b11b7d56f41b65dd8dd5073b496503abc9bc8db31483d3817a8b8246f76d7d",
   "csp": {
     "present": true,
     "directives": {
@@ -106,7 +106,7 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 36,
+      "perf": 58,
       "a11y": 100,
       "bp": 100,
       "seo": 92
