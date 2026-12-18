@@ -21,8 +21,8 @@
     "urme.lang",
     "urme.sky"
   ],
-  "sizeBytes": 1454918,
-  "sha256": "1c37810eb6467950652de485ed733278f7e5dda6d2a42ffbff03489a800eae6a",
+  "sizeBytes": 1391367,
+  "sha256": "d2efba895f994c36829568b7d42ba98c199ef4e9f63460dc6266d6f9da4ce4de",
   "csp": {
     "present": true,
     "directives": {
@@ -71,14 +71,14 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
       "sync",
       "history",
       "bridge",
-      "ephem",
-      "ephem-stars"
+      "ephem"
     ]
   },
   "kit": {
@@ -93,14 +93,14 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
       "sync",
       "history",
       "bridge",
-      "ephem",
-      "ephem-stars"
+      "ephem"
     ]
   },
   "selfSerializing": false
