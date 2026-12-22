@@ -21,13 +21,13 @@
     "urme.lang",
     "urme.sky"
   ],
-  "sizeBytes": 1393169,
-  "sha256": "f5b11b7d56f41b65dd8dd5073b496503abc9bc8db31483d3817a8b8246f76d7d",
+  "sizeBytes": 1395607,
+  "sha256": "501506f384988e52a0d674f01ef30eaa5867041500d4a7c3fa49d9d133bc1086",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×10",
+      "script-src": "sha256×11",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "font-src": "'none'",
