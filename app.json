@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "urme",
   "name": "URME — Ghid de drumeție: plante, chihlimbar, fosile și Ansamblul Rupestru Aluniș",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "updated": "2026-12-27",
   "description": "Ghid offline, cu hartă, pentru o drumeție circulară de la Aluniș Retreat: plante de leac, chihlimbar, fosile și Ansamblul Rupestru Aluniș.",
   "egress": [],
@@ -21,8 +21,8 @@
     "urme.lang",
     "urme.sky"
   ],
-  "sizeBytes": 1497841,
-  "sha256": "7d797591023dfed637c546961670bd3222cfbab9951542c6b33fa8441e82dcd7",
+  "sizeBytes": 1503004,
+  "sha256": "4b87d93a2af197e606625e229bc8b8f2de555f964f8179d4cfa78c0aa49e9f47",
   "csp": {
     "present": true,
     "directives": {
@@ -83,7 +83,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
